@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #1e1e27, #0c0c11);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .container {
+    width: 360px;
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(0,0,0,0.25);
+    backdrop-filter: blur(6px);
+    text-align: center;
+  }
+  
+  h2 {
+    margin-bottom: 10px;
+    font-weight: 300;
+    font-size: 22px;
+  }
+  
+  .exercise-card {
+    background: rgba(255,255,255,0.08);
+    padding: 12px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .exercise-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    object-fit: cover;
+  }
+  
+  .exercise-info {
+    text-align: left;
+  }
+  
+  .exercise-info h3 {
+    margin: 0;
+    font-size: 18px;
+  }
+  
+  .exercise-info p {
+    margin: 4px 0 0;
+    font-size: 14px;
+    opacity: 0.8;
+  }
+  
+  button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    background: linear-gradient(to right, #6541ff, #ff62c0);
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    opacity: 0.8;
+  }
+  
